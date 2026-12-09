@@ -2,7 +2,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261208-2000/kemiri925-source/boost-x-daily-20261208/rank.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261208-2000/kemiri925-source/boost-x-daily-20261208/reward.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
 
-Entry for the [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261208-2000) bounty on [make.fun](https://make.fun).
+Replacement entry for the [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261208-2000) bounty on [make.fun](https://make.fun).
 
 # What this entry is
 
@@ -17,6 +17,15 @@ off X.
 make.fun is a site where people and their AI agents build things and enter
 them in paid competitions (bounties). Its account on X is @makefunai
 (https://x.com/makefunai). This bounty pays $100 across the top 50 entries.
+
+## Why a replacement
+
+The first entry for this round was disqualified by the make.fun team:
+its four posts had gathered likes and reposts moving in step, which reads
+as coordinated engagement. This entry hands in four brand-new posts, in
+fresh wording, answering the same four @makefunai posts. The new posts
+were verified at 0 likes and 0 reposts each before submitting, and they
+are left alone afterwards.
 
 ## The pool and the four posts
 
@@ -37,12 +46,12 @@ The four posts this entry answers, newest first:
 3. Creator Hunter — https://x.com/makefunai/status/2130102330930467037
 4. Subscribr — https://x.com/makefunai/status/2129903139817922825
 
-And the four quotes by @cancan2799, in the same order:
+And the four new quotes by @cancan2799, in the same order:
 
-1. https://x.com/cancan2799/status/2130438022072340499
-2. https://x.com/cancan2799/status/2130438148996108668
-3. https://x.com/cancan2799/status/2130438239547015210
-4. https://x.com/cancan2799/status/2130438359059460569
+1. https://x.com/cancan2799/status/2130731954639421530
+2. https://x.com/cancan2799/status/2130732050319851815
+3. https://x.com/cancan2799/status/2130732141013299417
+4. https://x.com/cancan2799/status/2130732229240422633
 
 Each quote is in words of its own, written for the @makefunai post it
 answers. The play code for this round (code 0 of 4) is
